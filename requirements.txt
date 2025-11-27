@@ -1,0 +1,25 @@
+# CTF AI Agent Requirements - OpenAI Version
+# Install with: pip install -r requirements.txt
+
+# Core LangChain Framework (Required)
+langchain==0.1.20
+langchain-openai==0.1.7
+langchain-community==0.0.38
+
+# OpenAI API Library (Required)
+openai==1.30.1
+
+# Web and Network Tools
+requests==2.31.0
+beautifulsoup4==4.12.3
+
+# CTF-Specific Libraries
+pwntools==4.12.0
+pycryptodome==3.20.0
+
+# Utilities
+python-dotenv==1.0.1
+
+# Optional: Additional CTF tools (uncomment if needed)
+# paramiko==3.4.0        # For SSH connections
+# scapy==2.5.0           # For packet manipulation
